@@ -1,0 +1,1 @@
+{"license":"MIT","name":"embertide-deck-01","private":true,"scripts":{"handin":"node main.ts","serve":"node serve.ts"},"type":"module"}
